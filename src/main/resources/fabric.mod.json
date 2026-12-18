@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "songplayer",
+  "version": "1.4.1",
+  "name": "SongPlayer",
+  "description": "Shows the currently playing Spotify / Apple Music track on the HUD. No login needed.",
+  "authors": [
+    "ItsAndis"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.itsandis.songplayer.SongPlayerMod"
+    ],
+    "modmenu": [
+      "com.itsandis.songplayer.SongPlayerModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "icon": "assets/songplayer/icon.png",
+  "suggests": {
+    "modmenu": "*"
+  }
+}
